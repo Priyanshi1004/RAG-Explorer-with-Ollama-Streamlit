@@ -1,0 +1,4 @@
+.ollama/
+.cache/
+venv/
+*.bin
